@@ -1,16 +1,15 @@
-## Hi there 👋
+# Greetings, I'm Otis-Dennis39
 
-<!--
-**Otis-Dennis39/Otis-Dennis39** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer · Spanish, Croatian & a bit of Korean
 
-Here are some ideas to get you started:
+Embedded systems developer | C#. Writing about what I build. Enjoys open source. 🧩 🔐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**On my radar:** web performance, open source and web performance
+
+**Who am I:** Network engineer · Python & FastAPI.
+
+**Tech I use:** Swift, Python, HTML & CSS, Haskell, Python & PyTorch
+
+**Beyond code:** Big on coffee. A firm believer in good documentation.
+
+Always happy to talk shop.
